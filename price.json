@@ -1,11 +1,11 @@
 {
   "market": "IRENEX_Green_Board_Industry",
   "regulation": "Article 16 Knowledge-Based Production Leap Law",
-  "price_per_kwh_irr": 110000,
-  "price_per_mwh_irr": 110000000,
+  "price_per_kwh_irr": 213028,
+  "price_per_mwh_irr": 213028000,
   "setup_cost_per_kw_irr": 250000000,
   "unit": "IRR",
   "target_sector": "Industrial (>1MW)",
-  "source_status": "fallback",
-  "updated_at": "2026-12-16 22:02:24 UTC"
+  "source_status": "live_irenex",
+  "updated_at": "2026-12-17 18:46:59 UTC"
 }
